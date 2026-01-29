@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+setup.py
+iflow_mcp_harshfolio_mcp_server_ga4.egg-info/PKG-INFO
+iflow_mcp_harshfolio_mcp_server_ga4.egg-info/SOURCES.txt
+iflow_mcp_harshfolio_mcp_server_ga4.egg-info/dependency_links.txt
+iflow_mcp_harshfolio_mcp_server_ga4.egg-info/entry_points.txt
+iflow_mcp_harshfolio_mcp_server_ga4.egg-info/requires.txt
+iflow_mcp_harshfolio_mcp_server_ga4.egg-info/top_level.txt
+mcp_server_ga4/__init__.py
+mcp_server_ga4/ga4_client.py
+mcp_server_ga4/main.py
+mcp_server_ga4/tools.py
